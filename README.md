@@ -93,3 +93,5 @@ These problems are intentionally selected because they cover the most common alg
 | 226 | Invert Binary Tree | Tree / DFS | Other |
 
 This quick table is meant for fast review: scan the problem number, identify the category, and jump directly into the relevant pattern for practice.
+
+*Dec 1st, 2026
